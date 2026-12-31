@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./ruturaj-bhome.webp" width="340" alt="Ruturaj Bhome">
+  <img src="./profile-reveal.svg" width="340" alt="Ruturaj Bhome">
 </p>
 
 <p align="center">
