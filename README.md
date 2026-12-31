@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-glow.svg" width="340" alt="Ruturaj Bhome">
+  <img src="./profile-cv.svg" width="340" alt="Ruturaj Bhome">
 </p>
 
 <p align="center">
