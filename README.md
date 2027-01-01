@@ -87,17 +87,12 @@ This prototype lets hospitals respond to referral requests before a patient arri
 ## GitHub activity
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="RutuRaj-1 3D Contribution Graph">
-</p>
-
-<p align="center">
-  <img src="./activity.svg" width="380" alt="From 1 January to 25 December 2026, I made 685 contributions across 92 active days.">
-  <img src="./repo-languages.svg" width="380" alt="On 25 December 2026, my 29 public repositories included 11 JavaScript, 8 Python, 7 TypeScript, 1 HTML, 1 C and 1 without a primary language.">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="RutuRaj-1 3D Contribution Graph — live contributions, language breakdown, and activity radar">
 </p>
 
 <p align="center">
   <a href="https://github.com/RutuRaj-1?tab=repositories">Browse all repositories</a> ·
-  <a href="https://github.com/RutuRaj-1?tab=overview&amp;from=2026-12-01&amp;to=2026-12-25">View the 2026 contribution calendar</a>
+  <a href="https://github.com/RutuRaj-1?tab=overview">View live contribution calendar</a>
 </p>
 
 ## Let’s connect
